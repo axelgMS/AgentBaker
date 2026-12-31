@@ -1,6 +1,6 @@
 module github.com/Azure/agentbaker
 
-go 1.23.0
+go 1.25.0
 
 require (
 	github.com/Azure/go-autorest/autorest/to v0.4.1
@@ -40,7 +40,7 @@ require (
 	github.com/spf13/pflag v1.0.6 // indirect
 	golang.org/x/net v0.41.0 // indirect
 	golang.org/x/sys v0.33.0 // indirect
-	golang.org/x/text v0.26.0 // indirect
+	golang.org/x/text v0.39.0 // indirect
 	gopkg.in/check.v1 v1.0.0-20201130134442-10cb98267c6c // indirect
 	gopkg.in/tomb.v1 v1.0.0-20141024135613-dd632973f1e7 // indirect
 )
